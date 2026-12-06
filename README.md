@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="banner.svg" alt="razex: Forza modding tools that run on a real console" width="100%"></p>
+﻿<p align="center"><img src="banner-photo.svg" alt="razex: Forza modding tools that run on a real console" width="100%"></p>
 
 **If it can't run on a real console, I don't ship it.**
 
@@ -63,4 +63,5 @@ I founded and run Forza Horizon Legacy, a Discord server for the Forza Horizon 1
 Players meet up in online lobbies through Xbox Live/Snet. The game runs peer-to-peer, so all you need is the game and an Xbox Live Gold equivalent like Game Pass Essential.
 
 [Join the server](https://discord.gg/HBMTVdF7Pj)
+
 
