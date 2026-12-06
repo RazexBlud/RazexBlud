@@ -22,8 +22,8 @@ Unreleased projects have no release date yet.
 Brings 446 cars from Forza Motorsport 4 into the original Forza Horizon as two separate installable DLC. Works on Xenia and modded (RGH/JTAG) Xbox 360 consoles.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RazexBlud/razex/main/screenshots/fm4-imported-logo.jpeg" alt="Forza Imported logo" width="49%">
-  <img src="https://raw.githubusercontent.com/RazexBlud/razex/main/screenshots/fm4-imported-e60-m5.jpeg" alt="Imported E60 M5 from Forza Motorsport 4 in Forza Horizon co-op" width="49%">
+  <img src="screenshots/fm4-imported-logo.jpeg" alt="Forza Imported logo" width="49%">
+  <img src="screenshots/fm4-imported-e60-m5.jpeg" alt="Imported E60 M5 from Forza Motorsport 4 in Forza Horizon co-op" width="49%">
 </p>
 
 ## ForzaPartTool
@@ -31,12 +31,12 @@ Brings 446 cars from Forza Motorsport 4 into the original Forza Horizon as two s
 Car and part tool for Forza Horizon 1.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RazexBlud/razex/main/screenshots/forzaparttool-viewer.png" alt="ForzaPartTool 3D viewer and part editor" width="100%">
+  <img src="screenshots/forzaparttool-viewer.png" alt="ForzaPartTool 3D viewer and part editor" width="100%">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RazexBlud/razex/main/screenshots/forzaparttool-ford-focus-st.jpeg" alt="Ford Focus ST with a custom hood exhaust in game" width="32%">
-  <img src="https://raw.githubusercontent.com/RazexBlud/razex/main/screenshots/forzaparttool-bmw-m3.jpeg" alt="Custom BMW M3 in the ForzaPartTool viewer" width="32%">
-  <img src="https://raw.githubusercontent.com/RazexBlud/razex/main/screenshots/forzaparttool-corvette.jpeg" alt="Part editing on a Corvette in ForzaPartTool" width="32%">
+  <img src="screenshots/forzaparttool-ford-focus-st.jpeg" alt="Ford Focus ST with a custom hood exhaust in game" width="32%">
+  <img src="screenshots/forzaparttool-bmw-m3.jpeg" alt="Custom BMW M3 in the ForzaPartTool viewer" width="32%">
+  <img src="screenshots/forzaparttool-corvette.jpeg" alt="Part editing on a Corvette in ForzaPartTool" width="32%">
 </p>
 
 ## FH2 Xbox One lighting on 360
@@ -44,12 +44,12 @@ Car and part tool for Forza Horizon 1.
 The Forza Horizon 2 lighting look, running on the Xbox 360 itself. Not released yet.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RazexBlud/razex/main/screenshots/fh2-lighting-logo.jpeg" alt="Enhanced Lighting logo" width="49%">
-  <img src="https://raw.githubusercontent.com/RazexBlud/razex/main/screenshots/fh2-lighting-viper.jpeg" alt="Viper at night with the new headlight lighting" width="49%">
+  <img src="screenshots/fh2-lighting-logo.jpeg" alt="Enhanced Lighting logo" width="49%">
+  <img src="screenshots/fh2-lighting-viper.jpeg" alt="Viper at night with the new headlight lighting" width="49%">
 </p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RazexBlud/razex/main/screenshots/fh2-lighting-festival.jpeg" alt="Horizon festival entrance at night" width="49%">
-  <img src="https://raw.githubusercontent.com/RazexBlud/razex/main/screenshots/fh2-lighting-valley.jpeg" alt="Sunlit valley with the new lighting" width="49%">
+  <img src="screenshots/fh2-lighting-festival.jpeg" alt="Horizon festival entrance at night" width="49%">
+  <img src="screenshots/fh2-lighting-valley.jpeg" alt="Sunlit valley with the new lighting" width="49%">
 </p>
 
 ## Livery editor
@@ -63,3 +63,4 @@ I founded and run Forza Horizon Legacy, a Discord server for the Forza Horizon 1
 Players meet up in online lobbies through Xbox Live/Snet. The game runs peer-to-peer, so all you need is the game and an Xbox Live Gold equivalent like Game Pass Essential.
 
 [Join the server](https://discord.gg/HBMTVdF7Pj)
+
