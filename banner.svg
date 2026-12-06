@@ -11,10 +11,11 @@
     <text x="74" y="198" font-size="27" fill="#fff" fill-opacity="0.92">Console-first Forza modding tools</text>
     <g transform="translate(74,236)">
       <rect width="112" height="34" rx="17" fill="#fff" fill-opacity="0.22"/><text x="56" y="22.5" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Xbox 360</text>
-      <g transform="translate(124,0)"><rect width="150" height="34" rx="17" fill="#fff" fill-opacity="0.22"/><text x="56" y="22.5" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Forza Horizon 1</text></g>
+      <g transform="translate(124,0)"><rect width="150" height="34" rx="17" fill="#fff" fill-opacity="0.22"/><text x="75" y="22.5" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Forza Horizon 1</text></g>
       <g transform="translate(286,0)"><rect width="112" height="34" rx="17" fill="#fff" fill-opacity="0.22"/><text x="56" y="22.5" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Built as DLC</text></g>
     </g>
   </g>
 </svg>
+
 
 
