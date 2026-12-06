@@ -25,18 +25,23 @@ Find me as **razex** on GitHub, `xtd_ac` on Discord, and **WhySoNervyy** on cons
 | 📦 **Designed as DLC** | Everything is built to be packaged and installed as DLC. |
 | 🔧 **Runs on real hardware** | No PC-only tricks. If it's a mod, it should work on the console. |
 
-## 🚀 Projects
+## 🔨 Projects I've made
+
+| Project | Status | What it is |
+|---|---|---|
+| 🖌️ **Livery editor** | 🚧 In progress | A livery editor built to produce console-ready, DLC-friendly results. |
+
+## 🛠️ Projects I've worked on
 
 | Project | Status | What it is |
 |---|---|---|
 | 🔁 [**FM4 Imported**](https://www.moddb.com/mods/fm4-imported) | ✅ Released | Brings **446 cars from Forza Motorsport 4** into the original Forza Horizon as **two separate installable DLC**. Works on **Xenia** and modded (**RGH/JTAG**) Xbox 360 consoles. |
 | 🚗 [**ForzaPartTool**](https://github.com/ryry2515/ForzaPartTool) | 🛠️ Tool | Car and part tool for **Forza Horizon 1**. |
 | 💡 **FH2 Xbox One lighting on 360** | 🚧 In progress | Brings the Forza Horizon 2 (Xbox One) lighting look to the Xbox 360, running on the console. |
-| 🖌️ **Livery editor** | 🚧 In progress | A livery editor built to produce console-ready, DLC-friendly results. |
 
 > Unreleased projects have no release date yet.
 
-## 📸 Screenshots
+## 📸 Screenshots of projects I've worked on
 
 ### 🔁 FM4 Imported
 
